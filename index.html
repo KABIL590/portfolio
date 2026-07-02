@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kabil K | Mechanical Engineer Portfolio</title>
+  <meta name="description" content="Kabil K — Mechanical Engineering student specializing in CAD modeling, FEA simulation, and manufacturing. Portfolio showcasing real projects, internship, and certifications." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ─── PRELOADER ─── -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-gear">⚙</div>
+    <div class="preloader-text">Loading Portfolio...</div>
+  </div>
+
+  <!-- ─── NAVBAR ─── -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-brand">
+      <span class="brand-icon">⚙</span>
+      <span>Kabil<span class="accent">.</span>K</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero"       class="nav-link" data-section="hero">Home</a></li>
+      <li><a href="#about"      class="nav-link" data-section="about">About</a></li>
+      <li><a href="#skills"     class="nav-link" data-section="skills">Skills</a></li>
+      <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+      <li><a href="#projects"   class="nav-link" data-section="projects">Projects</a></li>
+      <li><a href="#education"  class="nav-link" data-section="education">Education</a></li>
+      <li><a href="#contact"    class="nav-link" data-section="contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions" style="display: flex; gap: 12px; align-items: center;">
+      <a href="resume.pdf" target="_blank" class="nav-cta-secondary" id="navResumeBtn">Resume 📄</a>
+      <a href="mailto:kabilkasi360@gmail.com" class="nav-cta" id="navHireBtn">Hire Me</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ─── HERO ─── -->
+  <section id="hero" class="hero">
+    <canvas id="engineCanvas"></canvas>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-tag reveal-up" style="--d:.0s">
+        <span class="tag-dot"></span> Available for Internships & Entry-Level Roles
+      </div>
+      <h1 class="hero-name reveal-up" style="--d:.1s">
+        Hi, I'm <span class="gradient-text">Kabil K</span>
+      </h1>
+      <div class="hero-role reveal-up" style="--d:.2s">
+        <span class="role-static">Mechanical Engineer &amp; </span>
+        <span class="role-type" id="roleType"></span><span class="caret">|</span>
+      </div>
+      <p class="hero-summary reveal-up" style="--d:.3s">
+        Results-oriented Mechanical Engineering student with hands-on experience in
+        <strong>CAD modeling</strong>, <strong>FEA simulation</strong>, and
+        <strong>hydraulic systems manufacturing</strong>. Passionate about design-driven
+        innovation and precision engineering.
+      </p>
+      <div class="hero-btns reveal-up" style="--d:.4s">
+        <a href="#projects" class="btn-primary" id="heroProjects">View Projects</a>
+        <a href="resume.pdf" target="_blank" class="btn-outline" id="heroResume" style="border-color: var(--cyan); color: var(--cyan);">View Resume 📄</a>
+        <a href="#contact"  class="btn-outline"  id="heroContact">Contact Me</a>
+      </div>
+      <div class="hero-tools reveal-up" style="--d:.5s">
+        <span class="tools-label">Tools I use:</span>
+        <div class="tools-list">
+          <span class="tool-chip">AutoCAD</span>
+          <span class="tool-chip">SolidWorks</span>
+          <span class="tool-chip">MATLAB</span>
+          <span class="tool-chip">ANSYS</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-photo-wrap reveal-up" style="--d:.3s">
+      <div class="photo-ring r1"></div>
+      <div class="photo-ring r2"></div>
+      <div class="photo-ring r3"></div>
+      <div class="photo-frame">
+        <img src="profile.jpg" alt="Kabil K" class="hero-photo" />
+      </div>
+      <div class="photo-badge">
+        <span class="badge-icon">🏭</span>
+        <div>
+          <div class="badge-title">Industrial Trainee</div>
+          <div class="badge-sub">Hydro Meshines India</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-track"><div class="scroll-thumb"></div></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT ─── -->
+  <section id="about" class="section about-sec">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">// 01. about</span>
+        <h2 class="sec-title">About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-stats-col">
+          <div class="stat-card" id="statExp">
+            <div class="stat-num">1+</div>
+            <div class="stat-label">Industrial Internship</div>
+          </div>
+          <div class="stat-card" id="statProjects">
+            <div class="stat-num">3+</div>
+            <div class="stat-label">Engineering Projects</div>
+          </div>
+          <div class="stat-card" id="statCerts">
+            <div class="stat-num">5</div>
+            <div class="stat-label">Certifications</div>
+          </div>
+          <div class="stat-card" id="statClubs">
+            <div class="stat-num">3</div>
+            <div class="stat-label">Club Memberships</div>
+          </div>
+        </div>
+        <div class="about-text-col">
+          <p class="about-lead">
+            I'm <strong>Kabil K</strong>, a B.E. Mechanical Engineering student at
+            <strong>NATIONAL ENGINEERING COLLEGE, KOVILPATTI</strong> — driven by a passion
+            for precision design, manufacturing systems, and product development.
+          </p>
+          <p>
+            My journey spans from academic design projects involving kinematic analysis and
+            MATLAB simulations to real-world exposure at <strong>Hydro Meshines India Pvt. Ltd.</strong>,
+            where I worked on hydraulic cylinder manufacturing, assembly, pressure testing,
+            and quality control.
+          </p>
+          <p>
+            I believe great engineering lies at the intersection of analytical thinking and
+            hands-on making — and I strive to bring both to every project I undertake.
+          </p>
+          <div class="about-info-grid">
+            <div class="info-item"><span class="info-icon">📍</span><span>Kovilpatti, Tamil Nadu, India</span></div>
+            <div class="info-item"><span class="info-icon">🎓</span><span>B.E. Mechanical Engineering</span></div>
+            <div class="info-item"><span class="info-icon">🏫</span><span>NATIONAL ENGINEERING COLLEGE, KOVILPATTI</span></div>
+            <div class="info-item"><span class="info-icon">💼</span><span>Open to Internships</span></div>
+            <div class="info-item"><span class="info-icon">📧</span><span>kabilkasi360@gmail.com</span></div>
+            <div class="info-item"><span class="info-icon">📞</span><span>+91 63820 19812</span></div>
+            <div class="info-item"><span class="info-icon">🔗</span><a href="https://www.linkedin.com/in/kkabil" target="_blank" style="color:var(--cyan);text-decoration:none;font-weight:600">linkedin.com/in/kkabil</a></div>
+          </div>
+          <div class="interests-row">
+            <span class="interest-chip">⚙ Manufacturing Systems &amp; Automation</span>
+            <span class="interest-chip">📐 Product Design &amp; Development</span>
+          </div>
+          <div style="margin-top: 24px;">
+            <a href="resume.pdf" target="_blank" class="btn-primary" id="aboutResumeBtn">View Full Resume 📄</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SKILLS ─── -->
+  <section id="skills" class="section skills-sec">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">// 02. skills</span>
+        <h2 class="sec-title">Technical Skills</h2>
+      </div>
+      <div class="skills-layout">
+
+        <!-- CAD/Simulation -->
+        <div class="skill-group">
+          <h3 class="skill-group-title"><span>🖥</span> CAD &amp; Simulation</h3>
+          <div class="skill-bars">
+            <div class="skill-row">
+              <div class="skill-meta"><span class="skill-name">AutoCAD</span></div>
+              <div class="skill-track"><div class="skill-bar" data-w="88" style="--c:#00aaff"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-meta"><span class="skill-name">SolidWorks</span></div>
+              <div class="skill-track"><div class="skill-bar" data-w="82" style="--c:#ff6d00"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-meta"><span class="skill-name">ANSYS (FEA)</span></div>
+              <div class="skill-track"><div class="skill-bar" data-w="72" style="--c:#e040fb"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-meta"><span class="skill-name">MATLAB</span></div>
+              <div class="skill-track"><div class="skill-bar" data-w="78" style="--c:#ffca28"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Manufacturing -->
+        <div class="skill-group">
+          <h3 class="skill-group-title"><span>🏭</span> Manufacturing</h3>
+          <div class="skill-bars">
+            <div class="skill-row">
+              <div class="skill-meta"><span class="skill-name">Hydraulic Systems</span></div>
+              <div class="skill-track"><div class="skill-bar" data-w="80" style="--c:#00e5ff"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-meta"><span class="skill-name">Machining & Assembly</span></div>
+              <div class="skill-track"><div class="skill-bar" data-w="75" style="--c:#69f0ae"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-meta"><span class="skill-name">Quality Control & Testing</span></div>
+              <div class="skill-track"><div class="skill-bar" data-w="70" style="--c:#ff80ab"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-meta"><span class="skill-name">3D Printing / Fabrication</span></div>
+              <div class="skill-track"><div class="skill-bar" data-w="74" style="--c:#ea80fc"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Soft Skills Tags -->
+        <div class="skill-group soft-group">
+          <h3 class="skill-group-title"><span>🤝</span> Professional Skills</h3>
+          <div class="soft-tags">
+            <span class="soft-tag">Leadership</span>
+            <span class="soft-tag">Team Collaboration</span>
+            <span class="soft-tag">Fast Learner</span>
+            <span class="soft-tag">Self-Motivated</span>
+            <span class="soft-tag">Stress Analysis</span>
+            <span class="soft-tag">Kinematic Analysis</span>
+            <span class="soft-tag">Product Design</span>
+            <span class="soft-tag">Mechanism Design</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── EXPERIENCE ─── -->
+  <section id="experience" class="section exp-sec">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">// 03. experience</span>
+        <h2 class="sec-title">Work Experience</h2>
+      </div>
+      
+      <!-- Internship 1 (HI-TECH CNC AUTOMATION) -->
+      <div class="exp-card" id="expCard1" style="margin-bottom: 24px;">
+        <div class="exp-header">
+          <div class="exp-icon">⚙️</div>
+          <div class="exp-meta">
+            <div class="exp-role">Industrial Trainee — CNC Programming &amp; Operations</div>
+            <div class="exp-company">HI-TECH CNC AUTOMATION</div>
+            <div class="exp-details">
+              <span class="exp-loc">📍 Coimbatore, India</span>
+              <span class="exp-date">🗓 May 22, 2026 – Jun 05, 2026</span>
+            </div>
+          </div>
+          <div class="exp-badge">Internship</div>
+        </div>
+        <div class="exp-body">
+          <ul class="exp-list">
+            <li>Learned hands-on operations of various CNC turning and milling machines, manufacturing methods, and operations.</li>
+            <li>Gained basic understanding of <strong>CNC Programming</strong> and CNC machine setup.</li>
+            <li>Demonstrated high self-motivation to acquire new industrial manufacturing skills.</li>
+          </ul>
+          <div style="margin-top: 20px;">
+            <a href="cert_hitech_cnc.pdf" target="_blank" class="btn-outline" style="padding: 8px 20px; font-size: 0.85rem; border-width: 1.5px; border-color: var(--cyan); color: var(--cyan);">View Certificate ↗</a>
+          </div>
+        </div>
+        <div class="exp-tags">
+          <span class="exp-tag">CNC Programming</span>
+          <span class="exp-tag">CNC Machines</span>
+          <span class="exp-tag">Manufacturing Methods</span>
+          <span class="exp-tag">CNC Turning</span>
+          <span class="exp-tag">CNC Milling</span>
+        </div>
+      </div>
+
+      <!-- Internship 2 (Hydro Meshines) -->
+      <div class="exp-card" id="expCard2">
+        <div class="exp-header">
+          <div class="exp-icon">🏭</div>
+          <div class="exp-meta">
+            <div class="exp-role">Industrial Trainee — Hydraulic Systems</div>
+            <div class="exp-company">Hydro Meshines India Private Limited</div>
+            <div class="exp-details">
+              <span class="exp-loc">📍 Coimbatore, India</span>
+              <span class="exp-date">🗓 Dec 20, 2025 – Jan 05, 2026</span>
+            </div>
+          </div>
+          <div class="exp-badge">Internship</div>
+        </div>
+        <div class="exp-body">
+          <ul class="exp-list">
+            <li>Gained hands-on experience in <strong>hydraulic cylinder manufacturing</strong> and hydraulic power pack assembly.</li>
+            <li>Involved in <strong>machining operations</strong>, sub-assembly, <strong>pressure testing</strong>, and quality control inspections.</li>
+            <li>Conducted hydraulic system analysis including <strong>flow rate, pressure parameters</strong>, and leak detection.</li>
+          </ul>
+          <div style="margin-top: 20px;">
+            <a href="cert_hydro_meshines.pdf" target="_blank" class="btn-outline" style="padding: 8px 20px; font-size: 0.85rem; border-width: 1.5px; border-color: var(--cyan); color: var(--cyan);">View Certificate ↗</a>
+          </div>
+        </div>
+        <div class="exp-tags">
+          <span class="exp-tag">Hydraulic Systems</span>
+          <span class="exp-tag">Machining</span>
+          <span class="exp-tag">Quality Control</span>
+          <span class="exp-tag">Pressure Testing</span>
+          <span class="exp-tag">Assembly</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PROJECTS ─── -->
+  <section id="projects" class="section proj-sec">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">// 04. projects</span>
+        <h2 class="sec-title">Engineering Projects</h2>
+      </div>
+      <div class="proj-grid">
+
+        <!-- Project 1 (Smart College Bus TMS UI/UX) -->
+        <a href="project_tms.pdf" target="_blank" class="proj-card featured" id="projTms" style="text-decoration: none; color: inherit; display: flex; flex-direction: column;">
+          <div class="proj-glow"></div>
+          <div class="proj-top">
+            <div class="proj-number">01</div>
+            <span class="proj-featured-badge">⭐ Featured Report ↗</span>
+          </div>
+          <div class="proj-icon-wrap">🚌</div>
+          <h3 class="proj-title">Smart College Bus Transport Management System (UI/UX Case Study)</h3>
+          <p class="proj-desc">
+            An experiential learning project designing a user-centered campus transportation and digital canteen experience.
+            Conducted user research (30 participants), sitemap architecture, interactive Figma prototyping, and usability testing.
+          </p>
+          <div class="proj-period">🗓 Even Semester 2025 – 2026</div>
+          <div class="proj-tools">
+            <span class="proj-tool">Figma</span>
+            <span class="proj-tool">UI/UX Design</span>
+            <span class="proj-tool">User Research</span>
+            <span class="proj-tool">Usability Testing</span>
+            <span class="proj-tool">Balsamiq</span>
+          </div>
+        </a>
+
+        <!-- Project 2 (Shaft Diameter Optimization) -->
+        <div class="proj-card" id="proj1">
+          <div class="proj-glow"></div>
+          <div class="proj-top">
+            <div class="proj-number">02</div>
+          </div>
+          <div class="proj-icon-wrap">📊</div>
+          <h3 class="proj-title">Optimization of Shaft Diameter in Muff Coupling Using MATLAB</h3>
+          <p class="proj-desc">
+            Performed parametric optimization of muff coupling shaft diameter using MATLAB simulations
+            to minimize von Mises stress under variable loading conditions. Achieved measurable improvement
+            in structural safety factor by iterating across shaft diameter ranges.
+          </p>
+          <div class="proj-period">🗓 Feb 2025 – Apr 2025</div>
+          <div class="proj-tools">
+            <span class="proj-tool">MATLAB</span>
+            <span class="proj-tool">Stress Analysis</span>
+            <span class="proj-tool">Parametric Optimization</span>
+            <span class="proj-tool">Mechanical Design Theory</span>
+          </div>
+        </div>
+
+        <!-- Project 3 (Self-Aligning Drill Guide) -->
+        <div class="proj-card" id="proj2">
+          <div class="proj-glow"></div>
+          <div class="proj-top">
+            <div class="proj-number">03</div>
+          </div>
+          <div class="proj-icon-wrap">🔩</div>
+          <h3 class="proj-title">Portable Self-Aligning Drill Guide with Auto Center Detection &amp; Perpendicular Control</h3>
+          <p class="proj-desc">
+            Designed a portable drill guide mechanism with automatic center detection, auto-locking
+            mechanism, and perpendicular control feature. Improved drilling accuracy and usability
+            for non-precision environments.
+          </p>
+          <div class="proj-period">🗓 Feb 2026 – Apr 2026</div>
+          <div class="proj-tools">
+            <span class="proj-tool">SolidWorks</span>
+            <span class="proj-tool">CAD Modeling</span>
+            <span class="proj-tool">Mechanism Design</span>
+          </div>
+        </div>
+
+        <!-- Project 4 (Flapping Wing) -->
+        <div class="proj-card" id="proj3">
+          <div class="proj-glow"></div>
+          <div class="proj-top">
+            <div class="proj-number">04</div>
+          </div>
+          <div class="proj-icon-wrap">🦋</div>
+          <h3 class="proj-title">Flapping Wing Mechanism Design and Fabrication</h3>
+          <p class="proj-desc">
+            Designed and fabricated a 3D-printed bio-inspired flapping wing mechanism using
+            crank-rocker four-bar linkage to convert rotational motion into flapping.
+            Performed kinematic analysis to validate range of motion and gear ratio selection.
+          </p>
+          <div class="proj-period">🗓 Aug 2024 – Dec 2024</div>
+          <div class="proj-tools">
+            <span class="proj-tool">CAD Modeling</span>
+            <span class="proj-tool">3D Printing</span>
+            <span class="proj-tool">Kinematic Analysis</span>
+            <span class="proj-tool">Four-Bar Linkage</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── EDUCATION & CERTS ─── -->
+  <section id="education" class="section edu-sec">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">// 05. education</span>
+        <h2 class="sec-title">Education &amp; Certifications</h2>
+      </div>
+      <div class="edu-certs-grid">
+
+        <!-- Education Timeline -->
+        <div class="edu-col">
+          <h3 class="col-title">🎓 Education</h3>
+          <div class="timeline">
+            <div class="tl-item" id="edu1">
+              <div class="tl-dot"></div>
+              <div class="tl-card">
+                <div class="tl-date">Jan 2023 – Present</div>
+                <h4 class="tl-title">B.E. Mechanical Engineering</h4>
+                <div class="tl-inst">NATIONAL ENGINEERING COLLEGE, KOVILPATTI</div>
+                <div class="tl-tags">
+                  <span class="tl-tag">CAD/CAM</span>
+                  <span class="tl-tag">FEA</span>
+                  <span class="tl-tag">Thermodynamics</span>
+                </div>
+              </div>
+            </div>
+            <div class="tl-item" id="edu2">
+              <div class="tl-dot"></div>
+              <div class="tl-card">
+                <div class="tl-date">Completed Jan 2023</div>
+                <h4 class="tl-title">HSC — Bio-Maths</h4>
+                <div class="tl-inst">The Laksmi Mills Hr. Sec. School, Kovilpatti</div>
+                <div class="tl-tags">
+                  <span class="tl-tag">Mathematics</span>
+                  <span class="tl-tag">Physics</span>
+                  <span class="tl-tag">Biology</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certifications -->
+        <div class="certs-col">
+          <h3 class="col-title">📜 Certifications</h3>
+          <div class="certs-list">
+            <a href="cert_autocad.pdf" target="_blank" class="cert-item" id="cert1" style="text-decoration: none; color: inherit; display: flex;">
+              <div class="cert-icon">🏅</div>
+              <div class="cert-body">
+                <div class="cert-title" style="display: flex; align-items: center; gap: 6px;">Diploma in AutoCAD <span style="font-size: 0.75rem; color: var(--cyan);">↗</span></div>
+                <div class="cert-org">Authorised Training Centre</div>
+              </div>
+              <div class="cert-chip">CAD</div>
+            </a>
+            <a href="cert_matlab.pdf" target="_blank" class="cert-item" id="cert2" style="text-decoration: none; color: inherit; display: flex;">
+              <div class="cert-icon">🏅</div>
+              <div class="cert-body">
+                <div class="cert-title" style="display: flex; align-items: center; gap: 6px;">MATLAB Onramp <span style="font-size: 0.75rem; color: var(--cyan);">↗</span></div>
+                <div class="cert-org">MathWorks (Online)</div>
+              </div>
+              <div class="cert-chip">MATLAB</div>
+            </a>
+            <a href="cert_product_design.pdf" target="_blank" class="cert-item" id="cert3" style="text-decoration: none; color: inherit; display: flex;">
+              <div class="cert-icon">🏅</div>
+              <div class="cert-body">
+                <div class="cert-title" style="display: flex; align-items: center; gap: 6px;">Product Design and Manufacturing <span style="font-size: 0.75rem; color: var(--cyan);">↗</span></div>
+                <div class="cert-org">Course Completion Certificate</div>
+              </div>
+              <div class="cert-chip">Design</div>
+            </a>
+            <a href="cert_automation_in_manufacturing.pdf" target="_blank" class="cert-item" id="cert4" style="text-decoration: none; color: inherit; display: flex;">
+              <div class="cert-icon">🏅</div>
+              <div class="cert-body">
+                <div class="cert-title" style="display: flex; align-items: center; gap: 6px;">Automation in Manufacturing <span style="font-size: 0.75rem; color: var(--cyan);">↗</span></div>
+                <div class="cert-org">Course Completion Certificate</div>
+              </div>
+              <div class="cert-chip">Automation</div>
+            </a>
+            <a href="cert_work_system_design.pdf" target="_blank" class="cert-item" id="cert5" style="text-decoration: none; color: inherit; display: flex;">
+              <div class="cert-icon">🏅</div>
+              <div class="cert-body">
+                <div class="cert-title" style="display: flex; align-items: center; gap: 6px;">Work System Design <span style="font-size: 0.75rem; color: var(--cyan);">↗</span></div>
+                <div class="cert-org">Course Completion Certificate</div>
+              </div>
+              <div class="cert-chip">Systems</div>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Activities -->
+      <div class="activities-row">
+        <h3 class="col-title" style="margin-bottom:24px">🏆 Co-Curricular Activities</h3>
+        <div class="activities-grid">
+          <div class="activity-card" id="act1">
+            <span class="act-icon">⚙</span>
+            <div class="act-title">Mechanical Engineering Club</div>
+            <div class="act-sub">Member — NATIONAL ENGINEERING COLLEGE, KOVILPATTI</div>
+          </div>
+          <div class="activity-card" id="act2">
+            <span class="act-icon">🏭</span>
+            <div class="act-title">Industrial Engineering (IE) Club</div>
+            <div class="act-sub">Member — NEC</div>
+          </div>
+          <div class="activity-card" id="act3">
+            <span class="act-icon">🏑</span>
+            <div class="act-title">Hockey Team</div>
+            <div class="act-sub">Sports Member — NEC</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ─── -->
+  <section id="contact" class="section contact-sec">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">// 06. contact</span>
+        <h2 class="sec-title">Let's Connect</h2>
+        <p class="sec-sub">I'm actively looking for internship and entry-level opportunities in mechanical design, product development, or manufacturing engineering.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-left">
+          <a href="mailto:kabilkasi360@gmail.com" class="contact-card" id="cEmail">
+            <div class="cc-icon">📧</div>
+            <div>
+              <div class="cc-label">Email</div>
+              <div class="cc-val">kabilkasi360@gmail.com</div>
+            </div>
+            <span class="cc-arrow">→</span>
+          </a>
+          <a href="tel:+916382019812" class="contact-card" id="cPhone">
+            <div class="cc-icon">📞</div>
+            <div>
+              <div class="cc-label">Phone</div>
+              <div class="cc-val">+91 63820 19812</div>
+            </div>
+            <span class="cc-arrow">→</span>
+          </a>
+          <div class="contact-card static" id="cLocation">
+            <div class="cc-icon">📍</div>
+            <div>
+              <div class="cc-label">Location</div>
+              <div class="cc-val">Kovilpatti, Tamil Nadu, India</div>
+            </div>
+          </div>
+          <div class="contact-card static" id="cStatus">
+            <div class="cc-icon">✅</div>
+            <div>
+              <div class="cc-label">Status</div>
+              <div class="cc-val" style="color:#4ade80">Open to Opportunities</div>
+            </div>
+          </div>
+          <a href="https://www.linkedin.com/in/kkabil" target="_blank" class="contact-card" id="cLinkedin">
+            <div class="cc-icon">🔗</div>
+            <div>
+              <div class="cc-label">LinkedIn</div>
+              <div class="cc-val">linkedin.com/in/kkabil</div>
+            </div>
+            <span class="cc-arrow">→</span>
+          </a>
+          <div class="social-row">
+            <a href="https://www.linkedin.com/in/kkabil" target="_blank" class="soc-btn" id="socLinkedin" title="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM3.56 20.45h3.56V9H3.56v11.45zM22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.46C23.2 24 24 23.23 24 22.28V1.72C24 .77 23.2 0 22.23 0z"/></svg>
+              LinkedIn
+            </a>
+            <a href="mailto:kabilkasi360@gmail.com" class="soc-btn" id="socGmail" title="Gmail">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
+              Gmail
+            </a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm" onsubmit="handleFormSubmit(event)">
+          <h3 class="form-title">Send a Message</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Your Name</label>
+              <input type="text" id="fname" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="femail">Your Email</label>
+              <input type="email" id="femail" placeholder="john@example.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="fsubj">Subject</label>
+            <input type="text" id="fsubj" placeholder="Internship Opportunity / Collaboration" required />
+          </div>
+          <div class="form-group">
+            <label for="fmsg">Message</label>
+            <textarea id="fmsg" rows="5" placeholder="Tell me about the opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary form-submit" id="formSubmitBtn">
+            <span id="formBtnTxt">Send Message 🚀</span>
+          </button>
+          <div class="form-ok" id="formOk">✅ Message sent! I'll respond within 24 hours.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">⚙ Kabil K</div>
+      <div class="footer-copy">Mechanical Engineering Student · Kovilpatti, India</div>
+      <div class="footer-right">© <span id="fyear"></span> Kabil K. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
